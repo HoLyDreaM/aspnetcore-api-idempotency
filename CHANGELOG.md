@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 — 2026-12-26
+
+- İlgili makale bağlantıları blogdaki güncel adreslerle değiştirildi
+
 ## 1.0.2 — 2026-09-16
 
 - Proje `Blog-Makale/aspnetcore-api-idempotency` altına taşındı (workspace görünürlüğü)

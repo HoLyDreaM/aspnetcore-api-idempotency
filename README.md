@@ -133,7 +133,7 @@ Bu örnek **kimlik doğrulama içermez**. `X-Tenant-Id` istemci tarafından gön
 
 ## İlgili Makale
 
-[ASP.NET Core API’lerde Idempotency: 7 Adımda Çift İşlemi Önleme](http://mehmet-ozdemir.com.tr/asp-net-core-apilerde-idempotency-7-adimda-cift-islemi-onleme)
+[ASP.NET Core API’lerde Idempotency: 7 Adımda Çift İşlemi Önleme](https://www.mehmet-ozdemir.com.tr/asp-net-core-apilerde-idempotency-7-adimda-cift-islemi-onleme/)
 
 ## Yazar
 
